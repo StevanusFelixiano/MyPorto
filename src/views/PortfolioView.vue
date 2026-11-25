@@ -125,17 +125,17 @@ export default {
           imageUrl: 'Domura',
           status: `Domura is an appliance cleaning app for Indonesian homeowners, built by team DUE Studios, five of us (a project manager, two coders, and two designers), for the Sunrise Challenge, the last challenge at Apple Developer Academy @ BINUS – Bali, and now available on the App Store. The challenge was to help homeowners prevent costly appliance breakdowns with simple DIY maintenance steps and reminders when maintenance is due. You add your fridge, washing machine, or gas stove, Domura sets a cleaning schedule based on how often you use it and reminds you when a cleaning is due, then walks you through each cleaning with step-by-step 3D guides alongside Domu, a cheerful quokka. Every finished cleaning shows the money it helped save, with before and after photos, streaks, and badges, and everyone in a home can share the same appliances and schedule. As one of the coders, I built the app's front end, turning every screen the designers made into SwiftUI and connecting it to the Supabase backend.`,
           tech: 'Swift, SwiftUI, RealityKit, Rive, Supabase, Live Activities',
-          github: 'null',
+          github: 'https://github.com/DUE-Studios',
           demo: 'https://apps.apple.com/id/app/domura/id6823553968'
         },
         {
           id: 2,
           name: 'Ataste',
           imageUrl: 'Ataste',
-          status: `Ataste is a group-ordering app for Atas Artisan, a local bakery in Bali, built with my friend Johar as a side project outside the Academy challenges. We collaborated on the whole app together. Friends join a group order with one link and each adds their own items, then Ataste tracks the free-delivery threshold, splits whole cakes by the slice, writes the WhatsApp order in the format Atas expects, and tracks everyone's payment to the host. Ataste is an independent app and is not affiliated with Atas Artisan.`,
+          status: `Ataste is a group-ordering app for Atas Artisan, a local bakery in Bali, built with my friend Johar as a side project outside the Academy challenges, and now available on the App Store. We collaborated on the whole app together. Friends join a group order with one link and each adds their own items, then Ataste tracks the free-delivery threshold, splits whole cakes by the slice, writes the WhatsApp order in the format Atas expects, and tracks everyone's payment to the host. Ataste is an independent app and is not affiliated with Atas Artisan.`,
           tech: 'Swift, SwiftUI, Supabase, WhatsApp',
           github: 'null',
-          demo: 'null',
+          demo: 'https://apps.apple.com/id/app/ataste/id6818088705',
           drive: 'https://drive.google.com/drive/folders/1so6Qllz4ZehJ81heJIfhLyVS21TcC2Gb?usp=sharing'
         },
         {
